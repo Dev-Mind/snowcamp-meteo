@@ -1,4 +1,6 @@
-package fr.snowcamp.meteo
+package fr.snowcamp.meteo.services
+
+import fr.snowcamp.meteo.getPlatform
 
 class Greeting {
     private val platform = getPlatform()
