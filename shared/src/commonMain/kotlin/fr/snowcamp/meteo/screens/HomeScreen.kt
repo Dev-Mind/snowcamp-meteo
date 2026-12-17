@@ -16,10 +16,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import fr.snowcamp.meteo.components.HomeImageComponent
+import meteo.shared.generated.resources.Res
+import meteo.shared.generated.resources.click_me
+import org.jetbrains.compose.resources.stringResource
 
 
 @Composable
-@Preview
+@Preview(locale = "fr")
 fun HomeScreen() {
     MaterialTheme {
         var showContent by remember { mutableStateOf(false) }
@@ -31,7 +34,7 @@ fun HomeScreen() {
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Button(onClick = { showContent = !showContent }) {
-                Text("Click me please!")
+                Text(stringResource(Res.string.click_me))
             }
             HomeImageComponent(showContent = showContent)
         }
