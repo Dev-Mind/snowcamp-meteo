@@ -1,3 +1,9 @@
 <resources>
     <string name="click_me">Cliquez sur le bouton!</string>
+
+    <string name="app_name">Météo KMP</string>
+    <string name="menu_meteo">Météo</string>
+    <string name="menu_home">Accueil</string>
+
+    <string name="welcome">Bienvenue %1$s</string>
 </resources>

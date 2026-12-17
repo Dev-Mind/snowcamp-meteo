@@ -14,11 +14,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import fr.snowcamp.meteo.services.Greeting
+import fr.snowcamp.meteo.theme.AppColor
 import meteo.shared.generated.resources.Res
-import meteo.shared.generated.resources.compose_multiplatform
 import meteo.shared.generated.resources.logo
+import meteo.shared.generated.resources.welcome
 import org.jetbrains.compose.resources.imageResource
-import org.jetbrains.compose.resources.painterResource
+import org.jetbrains.compose.resources.stringResource
 
 @Composable
 @Preview(showBackground = true)
@@ -26,7 +27,7 @@ fun HomeImageComponent(showContent: Boolean = true) {
     AnimatedVisibility(showContent) {
         val greeting = remember { Greeting().greet() }
         Column(
-            modifier = Modifier.fillMaxWidth().background(Color(0xFF2E2841)),
+            modifier = Modifier.fillMaxWidth().background(AppColor.SecondaryColor),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Image(imageResource(Res.drawable.logo), null)
@@ -36,7 +37,7 @@ fun HomeImageComponent(showContent: Boolean = true) {
                 horizontalArrangement = androidx.compose.foundation.layout.Arrangement.Center
             ) {
                 Image(imageVector = SkiingIcon, contentDescription = null, modifier = Modifier.weight(0.1f))
-                Text("Compose: $greeting")
+                Text(stringResource(Res.string.welcome, greeting))
             }
 
         }
