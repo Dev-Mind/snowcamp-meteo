@@ -4,6 +4,17 @@
     <string name="app_name">Meteo KMP</string>
     <string name="menu_meteo">Meteo</string>
     <string name="menu_home">Home</string>
+    <string name="home_intro">An app to view the weather in a city, specially designed for Snowcamp.</string>
 
     <string name="welcome">Welcome %1$s</string>
+
+    <string name="error_icon_description">Error icon</string>
+
+    <string name="validation_required">This field is required</string>
+    <string name="validation_password_invalid">The password is invalid</string>
+    <string name="validation_number_invalid">The number is invalid</string>
+    <string name="validation_decimal_invalid">The decimal value is invalid</string>
+    <string name="validation_email_invalid">The email address is invalid</string>
+    <string name="validation_phone_invalid">The phone number is invalid</string>
+    <string name="action_ok_description">Ok</string>
 </resources>

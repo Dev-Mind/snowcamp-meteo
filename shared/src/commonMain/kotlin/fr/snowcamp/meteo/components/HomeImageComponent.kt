@@ -6,13 +6,12 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.tooling.preview.Preview
+import fr.snowcamp.meteo.PhonePreview
 import fr.snowcamp.meteo.services.Greeting
 import fr.snowcamp.meteo.theme.AppColor
 import meteo.shared.generated.resources.Res
@@ -22,7 +21,7 @@ import org.jetbrains.compose.resources.imageResource
 import org.jetbrains.compose.resources.stringResource
 
 @Composable
-@Preview(showBackground = true)
+@PhonePreview
 fun HomeImageComponent(showContent: Boolean = true) {
     AnimatedVisibility(showContent) {
         val greeting = remember { Greeting().greet() }
@@ -37,7 +36,7 @@ fun HomeImageComponent(showContent: Boolean = true) {
                 horizontalArrangement = androidx.compose.foundation.layout.Arrangement.Center
             ) {
                 Image(imageVector = SkiingIcon, contentDescription = null, modifier = Modifier.weight(0.1f))
-                Text(stringResource(Res.string.welcome, greeting))
+                RegularText(stringResource(Res.string.welcome, greeting))
             }
 
         }

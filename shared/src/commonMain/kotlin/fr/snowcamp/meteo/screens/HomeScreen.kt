@@ -14,7 +14,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import fr.snowcamp.meteo.PhonePreview
 import fr.snowcamp.meteo.components.HomeImageComponent
 import meteo.shared.generated.resources.Res
 import meteo.shared.generated.resources.click_me
@@ -22,7 +22,7 @@ import org.jetbrains.compose.resources.stringResource
 
 
 @Composable
-@Preview(locale = "fr")
+@PhonePreview
 fun HomeScreen() {
     MaterialTheme {
         var showContent by remember { mutableStateOf(false) }
