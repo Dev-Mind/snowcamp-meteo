@@ -4,6 +4,7 @@
     <string name="app_name">Météo KMP</string>
     <string name="menu_meteo">Météo</string>
     <string name="menu_home">Accueil</string>
+    <string name="home_title">Snowcamp meteo app.</string>
     <string name="home_intro">Une application pour afficher la météo d'une ville, conçue spécialement pour Snowcamp.</string>
 
     <string name="welcome">Bienvenue %1$s</string>
