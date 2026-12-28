@@ -19,4 +19,31 @@
     <string name="validation_email_invalid">The email address is invalid</string>
     <string name="validation_phone_invalid">The phone number is invalid</string>
     <string name="action_ok_description">Ok</string>
+
+    <string name="city_name">City name</string>
+    <string name="refresh">Refresh</string>
+
+    <string-array name="days_of_week">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
 </resources>
