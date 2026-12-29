@@ -23,7 +23,13 @@ fun AppNavigation(navController: NavHostController) {
             HomeScreen()
         }
         composable(Routes.METEO.name) {
-            MeteoScreen()
+            val viewModel = koinViewModel<MeteoScreenViewModel>()
+            val screenState by viewModel.screenState.collectAsState()
+            MeteoScreen(
+                screenState = screenState,
+                updateCityName = { viewModel.updateCityName(it) },
+                refreshMeteo = { viewModel.refreshMeteo() }
+            )
         }
     }
 }

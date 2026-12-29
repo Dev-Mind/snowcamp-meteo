@@ -26,14 +26,28 @@ sealed interface MeteoScreenState {
 class MeteoScreenViewModel(
     private val weatherRepository: WeatherRepository
 ) : ViewModel() {
+    private val _screenState = MutableStateFlow<MeteoScreenState>(MeteoScreenState.Loading)
+    val screenState = _screenState.asStateFlow()
 
 
     fun updateCityName(city: String) {
-
+        viewModelScope.launch {
+            _screenState.emit(MeteoScreenState.Success(city))
+        }
     }
 
     fun refreshMeteo() {
-
+        viewModelScope.launch {
+            when(val currentState = _screenState.value) {
+                is MeteoScreenState.Success -> {
+                    val forecast = weatherRepository.getWeather(currentState.city)
+                    _screenState.emit(currentState.copy(forecast = forecast))
+                }
+                is MeteoScreenState.Loading -> {
+                    // Do nothing, as we don't have a city to fetch the weather for.
+                }
+            }
+        }
     }
 }
 

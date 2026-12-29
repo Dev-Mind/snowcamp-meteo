@@ -13,4 +13,6 @@ val sharedModule = module {
 
     single { WeatherApiClient(BuildConfig.WEATHER_API_KEY) }
     single { WeatherRepository(get()) }
+
+    viewModelOf(::MeteoScreenViewModel)
 }

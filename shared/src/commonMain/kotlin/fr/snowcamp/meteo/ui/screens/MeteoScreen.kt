@@ -31,7 +31,11 @@ import meteo.shared.generated.resources.menu_meteo
 import org.jetbrains.compose.resources.stringResource
 
 @Composable
-fun MeteoScreen(screenState: MeteoScreenState = MeteoScreenState.Loading) {
+fun MeteoScreen(
+    screenState: MeteoScreenState = MeteoScreenState.Loading,
+    updateCityName: (String) -> Unit = {},
+    refreshMeteo: () -> Unit = {}
+) {
     Column(
         modifier = Modifier.fillMaxSize().padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -50,7 +54,7 @@ fun MeteoScreen(screenState: MeteoScreenState = MeteoScreenState.Loading) {
                 value = if (screenState is MeteoScreenState.Success) screenState.city else "",
                 modifier = Modifier.weight(4f),
                 onValueChange = {
-                    // updateCityName(it)
+                     updateCityName(it)
                 },
             )
             ButtonComponent(
@@ -59,7 +63,7 @@ fun MeteoScreen(screenState: MeteoScreenState = MeteoScreenState.Loading) {
                 text = "",
                 modifier = Modifier.weight(1f),
                 onClick = {
-                    // refreshMeteo()
+                    refreshMeteo()
                 },
             )
         }
